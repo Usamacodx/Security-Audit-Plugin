@@ -1,0 +1,550 @@
+/**
+ * WP Security Audit Pro Admin Styles
+ */
+
+/* General Styles */
+.wpsap-header {
+	margin-bottom: 30px;
+	padding-bottom: 20px;
+	border-bottom: 2px solid #0073aa;
+}
+
+.wpsap-header h1 {
+	color: #333;
+	margin-bottom: 5px;
+}
+
+.wpsap-subtitle {
+	color: #666;
+	font-size: 14px;
+	margin: 0;
+}
+
+/* Sections */
+.wpsap-section {
+	background: white;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wpsap-section-header {
+	padding: 20px;
+	border-bottom: 1px solid #eee;
+}
+
+.wpsap-section-header h2 {
+	margin: 0 0 5px 0;
+	font-size: 18px;
+	color: #333;
+}
+
+.wpsap-section-header p {
+	margin: 0;
+	color: #666;
+	font-size: 14px;
+}
+
+.wpsap-section-body {
+	padding: 20px;
+}
+
+/* Cards */
+.wpsap-cards-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+	margin-bottom: 30px;
+}
+
+.wpsap-card {
+	background: white;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	border-top: 4px solid #0073aa;
+	padding: 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wpsap-card h3 {
+	margin: 0 0 15px 0;
+	font-size: 14px;
+	text-transform: uppercase;
+	color: #666;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+
+.wpsap-card-content {
+	text-align: center;
+}
+
+/* Score Card */
+.wpsap-score-card {
+	border-top-color: #0073aa;
+	grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+	.wpsap-score-card {
+		grid-column: span 1;
+	}
+}
+
+.wpsap-score {
+	font-size: 48px;
+	font-weight: bold;
+	margin: 10px 0;
+	line-height: 1;
+}
+
+.wpsap-score-max {
+	font-size: 24px;
+	font-weight: normal;
+	color: #666;
+}
+
+/* Progress Bar */
+.wpsap-progress-bar {
+	height: 8px;
+	background: #f0f0f0;
+	border-radius: 4px;
+	overflow: hidden;
+	margin: 15px 0 0 0;
+}
+
+.wpsap-progress-fill {
+	height: 100%;
+	background: #28a745;
+	border-radius: 4px;
+	transition: width 0.3s ease;
+}
+
+.wpsap-progress-fill.wpsap-animate {
+	animation: wpsap-progress-animation 1.5s infinite;
+}
+
+@keyframes wpsap-progress-animation {
+	0% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.7;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+/* Numbers */
+.wpsap-number {
+	font-size: 36px;
+	font-weight: bold;
+	margin: 10px 0;
+	line-height: 1;
+}
+
+.wpsap-number.wpsap-critical {
+	color: #dc3545;
+}
+
+.wpsap-number.wpsap-warning {
+	color: #ffc107;
+}
+
+.wpsap-number.wpsap-passed {
+	color: #28a745;
+}
+
+.wpsap-ok {
+	color: #28a745;
+	margin: 10px 0 0 0;
+	font-size: 13px;
+}
+
+.wpsap-alert {
+	color: #dc3545;
+	margin: 10px 0 0 0;
+	font-size: 13px;
+}
+
+/* Issues */
+.wpsap-issue {
+	border-left: 4px solid #ddd;
+	padding: 15px;
+	margin-bottom: 15px;
+	background: #f9f9f9;
+	border-radius: 2px;
+}
+
+.wpsap-issue-critical {
+	border-left-color: #dc3545;
+	background: #fff5f5;
+}
+
+.wpsap-issue-warning {
+	border-left-color: #ffc107;
+	background: #fffaf0;
+}
+
+.wpsap-issue-header {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 10px;
+}
+
+.wpsap-issue-badge {
+	font-size: 11px;
+	font-weight: bold;
+	padding: 4px 8px;
+	border-radius: 2px;
+	white-space: nowrap;
+	background: #dc3545;
+	color: white;
+}
+
+.wpsap-issue h4 {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: #333;
+	flex: 1;
+}
+
+.wpsap-issue-message {
+	color: #666;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 0;
+}
+
+/* Tabs */
+.wpsap-results-tabs {
+	display: flex;
+	gap: 5px;
+	margin-bottom: 20px;
+	border-bottom: 1px solid #ddd;
+	flex-wrap: wrap;
+}
+
+.wpsap-tab-button {
+	background: transparent;
+	border: none;
+	border-bottom: 3px solid transparent;
+	padding: 10px 15px;
+	cursor: pointer;
+	color: #666;
+	font-weight: 500;
+	transition: all 0.3s ease;
+	font-size: 14px;
+	position: relative;
+	margin-bottom: -1px;
+}
+
+.wpsap-tab-button:hover {
+	color: #0073aa;
+}
+
+.wpsap-tab-button.active {
+	color: #0073aa;
+	border-bottom-color: #0073aa;
+}
+
+.wpsap-tab-count {
+	background: #0073aa;
+	color: white;
+	border-radius: 12px;
+	padding: 2px 8px;
+	font-size: 12px;
+	margin-left: 5px;
+	font-weight: bold;
+}
+
+.wpsap-tab-content {
+	margin-bottom: 20px;
+}
+
+/* Quick Links */
+.wpsap-quick-links {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 15px;
+}
+
+.wpsap-quick-link {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background: #f5f5f5;
+	border-radius: 4px;
+	text-decoration: none;
+	color: #333;
+	transition: all 0.3s ease;
+	border: 1px solid #ddd;
+}
+
+.wpsap-quick-link:hover {
+	background: #0073aa;
+	color: white;
+	border-color: #0073aa;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 8px rgba(0, 115, 170, 0.2);
+}
+
+.wpsap-quick-link .dashicons {
+	font-size: 32px;
+	width: 32px;
+	height: 32px;
+	margin-bottom: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wpsap-quick-link span {
+	text-align: center;
+	font-weight: 500;
+	font-size: 13px;
+}
+
+/* Export Buttons */
+.wpsap-export-buttons {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.wpsap-export-buttons .button {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.wpsap-export-buttons .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+/* Report Preview */
+.wpsap-report-preview {
+	background: #f9f9f9;
+	padding: 20px;
+	border-radius: 4px;
+	border: 1px solid #ddd;
+}
+
+.wpsap-report-summary {
+	margin-bottom: 30px;
+}
+
+.wpsap-report-summary h3 {
+	margin-top: 0;
+}
+
+.wpsap-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 15px;
+	margin-bottom: 20px;
+}
+
+.wpsap-summary-item {
+	display: flex;
+	flex-direction: column;
+	padding: 15px;
+	background: white;
+	border-radius: 4px;
+	border: 1px solid #ddd;
+}
+
+.wpsap-summary-item .label {
+	font-size: 12px;
+	color: #666;
+	text-transform: uppercase;
+	font-weight: 600;
+	margin-bottom: 5px;
+	letter-spacing: 0.5px;
+}
+
+.wpsap-summary-item .value {
+	font-size: 24px;
+	font-weight: bold;
+}
+
+/* Score Badge */
+.wpsap-score-badge {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 3px;
+	color: white;
+	font-weight: bold;
+	font-size: 13px;
+}
+
+/* Danger Zone */
+.wpsap-danger-zone {
+	border-top-color: #dc3545;
+}
+
+.wpsap-danger-zone .button-link-delete {
+	color: #dc3545;
+}
+
+.wpsap-danger-zone .button-link-delete:hover {
+	color: #c82333;
+}
+
+/* Dashboard Specific */
+.wpsap-dashboard .wrap {
+	max-width: 1200px;
+}
+
+/* Settings Page */
+.wpsap-settings .form-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.wpsap-settings .form-table th {
+	font-weight: 600;
+	color: #333;
+	text-align: left;
+	padding: 10px 0;
+}
+
+.wpsap-settings .form-table td {
+	padding: 10px 0;
+}
+
+.wpsap-settings .form-table input[type="text"],
+.wpsap-settings .form-table input[type="email"],
+.wpsap-settings .form-table input[type="password"],
+.wpsap-settings .form-table select {
+	width: 100%;
+	max-width: 400px;
+}
+
+.wpsap-settings .description {
+	display: block;
+	color: #666;
+	font-size: 13px;
+	margin-top: 5px;
+}
+
+/* Reports Page */
+.wpsap-reports .wp-list-table {
+	margin-top: 20px;
+}
+
+.wpsap-reports .wp-list-table th {
+	background: #f5f5f5;
+	font-weight: 600;
+}
+
+.wpsap-reports .wp-list-table td {
+	vertical-align: middle;
+}
+
+.wpsap-reports .button-small {
+	padding: 4px 8px;
+	font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.wpsap-cards-container {
+		grid-template-columns: 1fr;
+	}
+
+	.wpsap-score-card {
+		grid-column: span 1;
+	}
+
+	.wpsap-results-tabs {
+		flex-direction: column;
+	}
+
+	.wpsap-tab-button {
+		width: 100%;
+		text-align: left;
+		border-bottom: 1px solid #ddd;
+		border-left: 3px solid transparent;
+	}
+
+	.wpsap-tab-button.active {
+		border-bottom: 1px solid #ddd;
+		border-left: 3px solid #0073aa;
+	}
+
+	.wpsap-quick-links {
+		grid-template-columns: 1fr;
+	}
+
+	.wpsap-export-buttons {
+		flex-direction: column;
+	}
+
+	.wpsap-export-buttons .button {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.wpsap-settings .form-table input[type="text"],
+	.wpsap-settings .form-table input[type="email"],
+	.wpsap-settings .form-table input[type="password"],
+	.wpsap-settings .form-table select {
+		max-width: 100%;
+	}
+}
+
+/* Accessibility */
+.wpsap-card:focus,
+.wpsap-quick-link:focus,
+.wpsap-tab-button:focus {
+	outline: 2px solid #0073aa;
+	outline-offset: 2px;
+}
+
+button:focus {
+	outline-offset: -2px;
+}
+
+/* Dark mode support (if WordPress adds it in future) */
+@media (prefers-color-scheme: dark) {
+	.wpsap-section,
+	.wpsap-card,
+	.wpsap-quick-link,
+	.wpsap-issue,
+	.wpsap-summary-item,
+	.wpsap-report-preview {
+		background: #2c3e50;
+		border-color: #555;
+		color: #e0e0e0;
+	}
+
+	.wpsap-card h3,
+	.wpsap-section-header h2 {
+		color: #e0e0e0;
+	}
+
+	.wpsap-subtitle,
+	.wpsap-section-header p,
+	.wpsap-alert,
+	.wpsap-issue-message,
+	.wpsap-description {
+		color: #b0b0b0;
+	}
+
+	.wpsap-quick-link {
+		background: #34495e;
+	}
+
+	.wpsap-summary-item {
+		background: #34495e;
+	}
+}
